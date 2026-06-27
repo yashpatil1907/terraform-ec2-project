@@ -1,6 +1,6 @@
 resource "aws_instance" "web" {
 
-  ami           = var.ami
+  ami = "ami-08f44e8eca9095668"
   instance_type = var.instance_type
 
   tags = {
