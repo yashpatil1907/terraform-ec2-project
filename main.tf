@@ -1,7 +1,6 @@
 resource "aws_instance" "web" {
-
-  ami = "ami-08f44e8eca9095668"
-  instance_type = var.instance_type
+  ami           = "ami-0bc7aabcf58d1e02a"
+  instance_type = "c7i-flex.large"
 
   tags = {
     Name = "Terraform-Jenkins-Server"
